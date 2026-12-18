@@ -1,0 +1,26 @@
+{
+  "name": "vct-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vue-tsc --noEmit && vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@lucide/vue": "1.89.0",
+    "3d-force-graph": "^1.80.3",
+    "echarts": "^6.1.0",
+    "morphicons": "2.0.2",
+    "three": "^0.184.0",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.184.1",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2",
+    "vue-tsc": "^3.1.8"
+  }
+}

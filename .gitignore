@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.*
+secrets.*
+.playwright-cli/
+web/node_modules/
+web/dist/
+api/target/
